@@ -1,1 +1,1 @@
-Welcome to the ProofOfAlgorithms wiki!
+### This page is empty!
